@@ -4,9 +4,7 @@ Bienvenido a la documentación del proyecto final de la empresa de venta de insu
 Integrantes del Proyecto
 
 Sebastián Bustelo
-
 Facundo Ramírez
-
 Florencia Tigani
 
 Este proyecto es un sistema de gestión y venta de productos médicos especializados en las áreas de Ortopedia, Traumatología, Neurocirugía y Bucomaxilofacial.

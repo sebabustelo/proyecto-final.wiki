@@ -13,6 +13,6 @@ Secciones principales:
 
 [Arquitectura del Proyecto](https://github.com/sebabustelo/proyecto-final/wiki/_new#arquitectura-del-proyecto)
 
-[Descripción del Proyecto] (Descripción del Proyecto)
+[Descripción del Proyecto](https://github.com/sebabustelo/proyecto-final/wiki/Descripci%C3%B3n-del-Proyecto)
 
 [Guía de Uso](https://github.com/sebabustelo/proyecto-final/wiki/_new#gu%C3%ADa-de-uso)

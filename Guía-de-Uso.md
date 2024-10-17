@@ -17,3 +17,8 @@
 6. Envío del Enlace de Pago
  Tras la validación, se enviará un enlace para el pago del pedido al cliente.
 
+# Gestión de Stock
+El sistema verifica el stock de los productos antes de confirmar el pedido. Si no hay stock disponible, se notificará al cliente de inmediato.
+
+# Panel de Administración
+Los administradores tienen la capacidad de gestionar los productos, ver los pedidos pendientes y administrar los roles y permisos de los usuarios.

@@ -1,4 +1,4 @@
-Guía de Uso
+
 Crear un pedido
 Autenticarse en el sistema: El cliente debe iniciar sesión en el sistema para realizar un pedido.
 Navegar a la sección de productos: Seleccionar los productos deseados desde el catálogo.

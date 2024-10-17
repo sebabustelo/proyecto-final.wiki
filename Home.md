@@ -8,6 +8,7 @@ Florencia Tigani
 Este proyecto es un sistema de gestión y venta de productos médicos especializados en las áreas de Ortopedia, Traumatología, Neurocirugía y Bucomaxilofacial.
 
 Secciones principales:
+
 [Instalación](https://github.com/sebabustelo/proyecto-final/wiki/_new#instalaci%C3%B3n)
 
 [Arquitectura del Proyecto](https://github.com/sebabustelo/proyecto-final/wiki/_new#arquitectura-del-proyecto)

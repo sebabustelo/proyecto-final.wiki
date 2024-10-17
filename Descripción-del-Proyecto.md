@@ -1,4 +1,4 @@
-Descripción del Proyecto
+
 Este sistema de venta de insumos médicos se especializa en la gestión y venta de productos en las áreas de Ortopedia, Traumatología, Neurocirugía y Bucomaxilofacial.
 
 Funcionalidades principales:

@@ -41,7 +41,7 @@ Analista y tester, encargada de verificar el correcto funcionamiento de la aplic
 
 
 
-##Secciones principales:
+## Secciones principales:
 
 [Instalación](https://github.com/sebabustelo/proyecto-final/wiki/_new#instalaci%C3%B3n)
 

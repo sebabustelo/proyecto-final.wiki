@@ -6,13 +6,13 @@ Este proyecto es una aplicación web desarrollada en **CakePHP 5** para una empr
 
 Funcionalidades principales: 
 
-### Gestión de productos: Permite agregar, editar y eliminar productos médicos.
+- Gestión de productos: Permite agregar, editar y eliminar productos médicos.
 
-### Gestión de pedidos: Los clientes pueden realizar pedidos y hacer seguimiento de los mismos.
+- Gestión de pedidos: Los clientes pueden realizar pedidos y hacer seguimiento de los mismos.
 
-### Carga de órdenes médicas: Los usuarios pueden adjuntar órdenes médicas.
+- Carga de órdenes médicas: Los usuarios pueden adjuntar órdenes médicas.
 
-### Autenticación y roles (RBAC): El sistema utiliza un control de acceso basado en roles para gestionar permisos, login, registración, recuperación de contraseña.
+- Autenticación y roles (RBAC): El sistema utiliza un control de acceso basado en roles para gestionar permisos, login, registración, recuperación de contraseña.
 
 ## Integrantes del Proyecto
 

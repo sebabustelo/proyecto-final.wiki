@@ -4,13 +4,15 @@
 
 Este proyecto es una aplicación web desarrollada en **CakePHP 5** para una empresa dedicada a la **venta de insumos médicos**. La tienda en línea permite a los usuarios navegar y comprar productos especializados en las áreas de **Ortopedia**, **Traumatología**, **Neurocirugía**, y **Bucomaxilofacial**.
 
-Funcionalidades principales: Gestión de productos: Permite agregar, editar y eliminar productos médicos.
+Funcionalidades principales: 
 
-Gestión de pedidos: Los clientes pueden realizar pedidos y hacer seguimiento de los mismos.
+### Gestión de productos: Permite agregar, editar y eliminar productos médicos.
 
-Carga de órdenes médicas: Los usuarios pueden adjuntar órdenes médicas para validar ciertos productos.
+### Gestión de pedidos: Los clientes pueden realizar pedidos y hacer seguimiento de los mismos.
 
-Autenticación y roles (RBAC): El sistema utiliza un control de acceso basado en roles para gestionar permisos, login, registración, recuperación de contraseña.
+### Carga de órdenes médicas: Los usuarios pueden adjuntar órdenes médicas.
+
+### Autenticación y roles (RBAC): El sistema utiliza un control de acceso basado en roles para gestionar permisos, login, registración, recuperación de contraseña.
 
 ## Integrantes del Proyecto
 

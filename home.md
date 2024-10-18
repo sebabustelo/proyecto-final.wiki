@@ -25,6 +25,4 @@ Funcionalidades principales:
 
 ## Secciones principales:
 
-[Descripción del Proyecto](https://github.com/sebabustelo/proyecto-final/wiki/Descripci%C3%B3n-del-Proyecto)
-
 [Guía de Uso](https://github.com/sebabustelo/proyecto-final/wiki/Gu%C3%ADa-de-Uso)

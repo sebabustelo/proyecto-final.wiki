@@ -13,10 +13,6 @@ Este proyecto es una aplicación web desarrollada en **CakePHP 5** para una empr
 
 ## Secciones principales:
 
-[Instalación](https://github.com/sebabustelo/proyecto-final/wiki/_new#instalaci%C3%B3n)
-
-[Arquitectura del Proyecto](https://github.com/sebabustelo/proyecto-final/wiki/_new#arquitectura-del-proyecto)
-
 [Descripción del Proyecto](https://github.com/sebabustelo/proyecto-final/wiki/Descripci%C3%B3n-del-Proyecto)
 
 [Guía de Uso](https://github.com/sebabustelo/proyecto-final/wiki/Gu%C3%ADa-de-Uso)
